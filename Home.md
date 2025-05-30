@@ -30,5 +30,9 @@
           - [Методика расчета участка эжектора](url)
      - [Блок линии подогрева сетевой воды](url)
      - [Блок определения связей между участками](url)
+5. Документация для разработки
+     - [Техническое задание](https://github.com/LevShlyogin/Balance_plus/issues/1#issuecomment-2875092241)
+     - [Архитектурные решения](https://github.com/LevShlyogin/Balance_plus/issues/1#issuecomment-2872283544)
+     - [Пользовательский сценарий](https://github.com/LevShlyogin/Balance_plus/issues/5#issuecomment-2871401129)
 
 Тут мы накидываем идеи и мысли касательно проекта, что хотим видеть / реализовать, мб даже описать как: [**MindMap проекта**](https://github.com/LevShlyogin/Balance_plus/wiki/MindMap-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
