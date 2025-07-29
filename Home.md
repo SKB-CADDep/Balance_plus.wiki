@@ -16,5 +16,6 @@
      - [Архитектурные решения](https://github.com/LevShlyogin/Balance_plus/issues/1#issuecomment-2872283544)
      - [Пользовательский сценарий](https://github.com/LevShlyogin/Balance_plus/issues/5#issuecomment-2871401129)
 6. [Чек листы](https://github.com/LevShlyogin/Balance_plus/wiki/%D0%A7%D0%B5%D0%BA-%D0%BB%D0%B8%D1%81%D1%82%D1%8B)
+7. [Теория и т.п.](https://github.com/LevShlyogin/Balance_plus/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F-%D0%B8-%D1%82.%D0%BF.)
 
 Тут мы накидываем идеи и мысли касательно проекта, что хотим видеть / реализовать, мб даже описать как: [**MindMap проекта**](https://github.com/LevShlyogin/Balance_plus/wiki/MindMap-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0)
